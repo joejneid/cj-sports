@@ -136,9 +136,14 @@ export default function Home() {
   useLenis()
   const [loaded, setLoaded] = useState(false)
 
-  /* Force scroll to top on initial load */
+  /* Force scroll to top on initial load — defeat browser scroll restoration */
   useEffect(() => {
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual'
+    }
     window.scrollTo(0, 0)
+    document.documentElement.scrollTop = 0
+    document.body.scrollTop = 0
   }, [])
 
   return (
