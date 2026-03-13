@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Design Tokens ─── */
+:root {
+  /* Palette — derived from carbon-fiber chassis concept */
+  --color-dominant: #050505;
+  --color-surface: #0D0D0D;
+  --color-neutral: #1A1A1A;
+  --color-accent: #E8E8E8;
+  --color-highlight: #FFFFFF;
+  --color-text-primary: #F0F0F0;
+  --color-text-secondary: #666666;
+
+  /* Typography — set by next/font CSS variables, fallbacks for safety */
+  --font-heading: var(--font-space-grotesk), 'Space Grotesk', sans-serif;
+  --font-body: var(--font-inter), 'Inter', sans-serif;
+  --font-mono: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+}
+
+/* ─── Reset ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: var(--color-dominant);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ─── Custom Cursor — hide native cursor everywhere ─── */
+*,
+*::before,
+*::after {
+  cursor: none;
+}
+
+a,
+button,
+[role="button"],
+input,
+textarea,
+select,
+label {
+  cursor: none;
+}
+
+/* ─── Selection ─── */
+::selection {
+  background-color: var(--color-neutral);
+  color: var(--color-highlight);
+}
+
+::-moz-selection {
+  background-color: var(--color-neutral);
+  color: var(--color-highlight);
+}
+
+/* ─── Scrollbar — dark theme, thin ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-dominant);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-text-secondary);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* Firefox scrollbar */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-text-secondary) var(--color-dominant);
+}
+
+/* ─── Carbon-Fiber Texture Pattern ─── */
+.carbon-texture {
+  position: relative;
+}
+
+.carbon-texture::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 2px,
+      rgba(255, 255, 255, 0.012) 2px,
+      rgba(255, 255, 255, 0.012) 4px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 2px,
+      rgba(255, 255, 255, 0.008) 2px,
+      rgba(255, 255, 255, 0.008) 4px
+    );
+}
+
+/* ─── Utility Classes ─── */
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* ─── Reduced Motion — respect user preference ─── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ─── Touch Devices — restore native cursor ─── */
+@media (pointer: coarse) {
+  *,
+  *::before,
+  *::after {
+    cursor: auto;
+  }
+
+  a,
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+/* ─── Hero Headline Blend ─── */
+.hero-headline-blend {
+  mix-blend-mode: difference;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-headline-blend {
+    mix-blend-mode: normal;
+  }
+}

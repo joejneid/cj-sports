@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "title": "CJ-Sports — No Doubts, No Limits",
+    "description": "Premium multi-brand sportswear. Nike, Puma, Adidas — curated for athletes who refuse to compromise. Engineered for speed, built for winners."
+  },
+  "hero": {
+    "headline": "NO DOUBTS NO LIMITS",
+    "subline": "Premium sportswear for athletes who demand more. Three iconic brands. One relentless standard.",
+    "cta": "Shop Now",
+    "image": "/images/hero-athlete.jpg"
+  },
+  "manifesto": {
+    "statement": "We don't sell gear. We arm competitors. Every thread, every sole, every stitch in our catalog exists for one reason — to eliminate the gap between who you are and who you're about to become. CJ-Sports is where ambition meets equipment.",
+    "tagline": "ARM YOURSELF"
+  },
+  "products": [
+    {
+      "id": "NK-001",
+      "name": "Air Max Pulse",
+      "brand": "Nike",
+      "category": "Sneakers",
+      "price": 159.99,
+      "description": "Visible Air unit with responsive cushioning. Built for the streets, engineered for the track.",
+      "image": "/images/products/nike-air-max-pulse.jpg",
+      "badge": "NEW DROP"
+    },
+    {
+      "id": "NK-002",
+      "name": "Dri-FIT Strike Pro",
+      "brand": "Nike",
+      "category": "Apparel",
+      "price": 89.99,
+      "description": "Competition-grade training top. Thermoregulated mesh zones for zero-distraction performance.",
+      "image": "/images/products/nike-dri-fit-strike.jpg",
+      "badge": null
+    },
+    {
+      "id": "NK-003",
+      "name": "Elite Pro Backpack",
+      "brand": "Nike",
+      "category": "Accessories",
+      "price": 129.99,
+      "description": "40L capacity with dedicated shoe compartment. Ballistic nylon shell refuses to quit.",
+      "image": "/images/products/nike-elite-backpack.jpg",
+      "badge": null
+    },
+    {
+      "id": "PM-001",
+      "name": "Deviate Nitro 3",
+      "brand": "Puma",
+      "category": "Sneakers",
+      "price": 174.99,
+      "description": "Nitrogen-infused midsole returns more energy than you put in. Race-day weapon.",
+      "image": "/images/products/puma-deviate-nitro.jpg",
+      "badge": "BEST SELLER"
+    },
+    {
+      "id": "PM-002",
+      "name": "Train All Day Tee",
+      "brand": "Puma",
+      "category": "Apparel",
+      "price": 54.99,
+      "description": "dryCELL moisture-wicking fabric. From 5AM sessions to midnight runs — one shirt, no excuses.",
+      "image": "/images/products/puma-train-tee.jpg",
+      "badge": null
+    },
+    {
+      "id": "PM-003",
+      "name": "Fundamentals Cap",
+      "brand": "Puma",
+      "category": "Accessories",
+      "price": 34.99,
+      "description": "Curved bill with moisture-wicking sweatband. Sun protection that matches your intensity.",
+      "image": "/images/products/puma-fundamentals-cap.jpg",
+      "badge": null
+    },
+    {
+      "id": "AD-001",
+      "name": "Ultraboost Light 24",
+      "brand": "Adidas",
+      "category": "Sneakers",
+      "price": 189.99,
+      "description": "30% lighter BOOST midsole. Continental rubber outsole grips like race tires on wet asphalt.",
+      "image": "/images/products/adidas-ultraboost-light.jpg",
+      "badge": "PREMIUM"
+    },
+    {
+      "id": "AD-002",
+      "name": "HIIT Heat.RDY Tank",
+      "brand": "Adidas",
+      "category": "Apparel",
+      "price": 64.99,
+      "description": "HEAT.RDY technology disperses heat before it slows you down. Designed for interval warfare.",
+      "image": "/images/products/adidas-hiit-tank.jpg",
+      "badge": null
+    },
+    {
+      "id": "AD-003",
+      "name": "Performance Gym Sack",
+      "brand": "Adidas",
+      "category": "Accessories",
+      "price": 44.99,
+      "description": "Recycled polyester shell. Drawcord closure locks in essentials. Zero waste, zero compromise.",
+      "image": "/images/products/adidas-gym-sack.jpg",
+      "badge": null
+    }
+  ],
+  "brands": [
+    {
+      "id": "nike",
+      "name": "Nike",
+      "tagline": "Just Do It",
+      "description": "The world's most recognized athletic brand. Innovation that moves the world forward — from Air Max to Flyknit, every product is a statement of possibility.",
+      "logo": "/images/brands/nike-logo.svg",
+      "atmosphere": "Electric intensity"
+    },
+    {
+      "id": "puma",
+      "name": "Puma",
+      "tagline": "Forever Faster",
+      "description": "Speed is a lifestyle. Puma merges sport and culture into gear that performs on the track and commands respect on the street.",
+      "logo": "/images/brands/puma-logo.svg",
+      "atmosphere": "Raw velocity"
+    },
+    {
+      "id": "adidas",
+      "name": "Adidas",
+      "tagline": "Impossible Is Nothing",
+      "description": "Three stripes that changed sport forever. From BOOST technology to Primeknit engineering, Adidas builds the tools that let athletes rewrite limits.",
+      "logo": "/images/brands/adidas-logo.svg",
+      "atmosphere": "Precision engineering"
+    }
+  ],
+  "edge": {
+    "headline": "THE CJ-SPORTS EDGE",
+    "subline": "We don't compete with other stores. We compete with your expectations.",
+    "values": [
+      {
+        "id": "01",
+        "title": "Premium Brands Only",
+        "description": "Three globally dominant brands. No filler. No compromises. Every product in our catalog has earned its place.",
+        "counter": { "value": 3, "suffix": "+", "label": "Iconic Brands" }
+      },
+      {
+        "id": "02",
+        "title": "Deep Catalog",
+        "description": "Sneakers, apparel, accessories — curated across categories so you build a complete arsenal, not a random collection.",
+        "counter": { "value": 500, "suffix": "+", "label": "Products" }
+      },
+      {
+        "id": "03",
+        "title": "Athlete-Tested Community",
+        "description": "Trusted by a growing community of athletes, runners, and style-conscious competitors who demand performance and edge.",
+        "counter": { "value": 50, "suffix": "K+", "label": "Customers" }
+      },
+      {
+        "id": "04",
+        "title": "Always On",
+        "description": "Questions at 2AM before race day? We've got you. Support that matches your training schedule — never closed.",
+        "counter": { "value": 24, "suffix": "/7", "label": "Support" }
+      }
+    ]
+  },
+  "editorial": [
+    {
+      "id": "look-01",
+      "headline": "THE MORNING RITUAL",
+      "body": "5:47AM. The city is still dark. Your laces are already tied. This is the hour that separates athletes from everyone else. The gear you choose at this moment defines the session ahead.",
+      "image": "/images/editorial/morning-ritual.jpg",
+      "cta": "Shop Training"
+    },
+    {
+      "id": "look-02",
+      "headline": "STREET TO STADIUM",
+      "body": "Performance doesn't clock out when you leave the gym. The new generation of athletic wear crosses boundaries — from the track to the terminal, from warmup to nightlife. Dress like you train: with intent.",
+      "image": "/images/editorial/street-stadium.jpg",
+      "cta": "Shop Lifestyle"
+    },
+    {
+      "id": "look-03",
+      "headline": "THE ARSENAL",
+      "body": "Every athlete has a kit. Not a wardrobe — a kit. Shoes built for specific surfaces. Layers calibrated for specific conditions. Accessories that solve specific problems. Build yours with surgical precision.",
+      "image": "/images/editorial/the-arsenal.jpg",
+      "cta": "Build Your Kit"
+    }
+  ],
+  "studio": {
+    "headline": "BUILT DIFFERENT",
+    "body": "CJ-Sports was born from a single conviction: athletes deserve a shopping experience as demanding as their training. We curate exclusively from Nike, Puma, and Adidas — the three brands that have consistently pushed the boundaries of athletic performance. No marketplace noise. No discount-bin compromises. Every product in our catalog has been selected with the same precision an athlete brings to their craft. This is sportswear retail, engineered from the ground up.",
+    "founded": "2024",
+    "location": "Online — Worldwide",
+    "notable_partnerships": ["Nike Authorized Retailer", "Puma Select Partner", "Adidas Premium Stockist"],
+    "image": "/images/studio/cj-sports-hq.jpg"
+  },
+  "contact": {
+    "headline": "GET IN THE GAME",
+    "subline": "Questions, partnerships, or wholesale inquiries — we respond faster than your sprint time.",
+    "email": "hello@cj-sports.com",
+    "newsletter_cta": "Join the starting line. Get early access to drops and exclusive collections.",
+    "socials": [
+      { "platform": "Instagram", "handle": "@cjsports", "url": "https://instagram.com/cjsports" },
+      { "platform": "Twitter", "handle": "@cjsports", "url": "https://twitter.com/cjsports" },
+      { "platform": "TikTok", "handle": "@cjsports", "url": "https://tiktok.com/@cjsports" }
+    ]
+  },
+  "nav": {
+    "logo": {
+      "text": "CJ-SPORTS",
+      "image": "/images/cj-sports-logo.png"
+    },
+    "links": [
+      { "label": "Shop", "href": "#products" },
+      { "label": "Brands", "href": "#brands" },
+      { "label": "Lookbook", "href": "#editorial" },
+      { "label": "About", "href": "#studio" },
+      { "label": "Contact", "href": "#contact" }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "firm_name": "CJ-Sports",
+  "firm_slug": "cj-sports",
+  "sector": "e-commerce",
+  "sub_sector": "luxury sportswear aggregator",
+  "location": "Online",
+  "team_size": null,
+  "years_active": null,
+  "services": [
+    "Multi-brand sportswear retail",
+    "Nike product curation",
+    "Puma product curation",
+    "Adidas product curation",
+    "Premium athletic lifestyle"
+  ],
+  "target_audience": "Style-conscious athletes and sneakerheads aged 18-35 who demand premium brands with a curated, editorial shopping experience",
+  "tone": ["extreme", "dark", "bold", "premium", "aggressive", "kinetic", "luxury-streetwear"],
+  "existing_url": null,
+  "notable_projects": null,
+  "material_vocabulary": ["carbon fiber", "rubber", "mesh textile", "matte black", "brushed metal"],
+  "brand_colors_mentioned": ["#000000", "#FFFFFF", "#808080"],
+  "brand_vocabulary": ["No Doubts, No Limits", "CJ-Sports"],
+  "logo": {
+    "path": "/images/logo.jpeg",
+    "description": "Brushstroke calligraphic C mark in silver/gray on pure black background, CJ-SPORTS in spaced uppercase, tagline NO DOUBTS, NO LIMITS below"
+  },
+  "award_target": "SOTM",
+  "budget_signal": "premium",
+  "brands_carried": ["Nike", "Puma", "Adidas"],
+  "design_directive": "Take design to the extreme — SOTM target, not just SOTD. Dark theme mandatory.",
+  "gaps": [
+    "No physical location — online-only store",
+    "No team size — trust signals will use brand partnerships instead",
+    "No product catalog provided — will scaffold with premium placeholder products",
+    "No existing URL — starting from clean slate"
+  ]
+}

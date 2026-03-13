@@ -1,0 +1,145 @@
+{
+  "concept_sentence": "CJ-Sports is built as a carbon-fiber chassis — every surface is engineered for speed, every interaction has the snap of a starting pistol, and the products emerge from darkness like athletes entering the arena under stadium lights.",
+  "material_metaphor": "Carbon fiber — lightweight, impossibly strong, visible weave pattern as texture, race-grade precision",
+  "motion_metaphor": "The explosive first stride off the starting block — instant acceleration, controlled deceleration, every movement purposeful and athletic",
+  "palette": {
+    "dominant": "#050505",
+    "dominant_name": "void black — the darkness before the stadium lights fire",
+    "accent": "#E8E8E8",
+    "accent_name": "titanium white — stadium floodlight glare",
+    "neutral": "#1A1A1A",
+    "neutral_name": "carbon weave — the structural dark gray",
+    "text_primary": "#F0F0F0",
+    "text_secondary": "#666666",
+    "highlight": "#FFFFFF",
+    "highlight_name": "pure light — used surgically for maximum impact",
+    "surface": "#0D0D0D",
+    "surface_name": "matte rubber — card and section backgrounds"
+  },
+  "typography": {
+    "heading": {
+      "font": "Space Grotesk",
+      "weights": [500, 700],
+      "style": "Geometric, sharp, athletic — feels engineered not designed",
+      "google_fonts": true
+    },
+    "body": {
+      "font": "Inter",
+      "weights": [300, 400, 500],
+      "style": "Clean, technical, highly legible at small sizes",
+      "google_fonts": true
+    },
+    "mono": {
+      "font": "JetBrains Mono",
+      "weights": [400],
+      "style": "Technical labels, prices, product codes",
+      "google_fonts": true
+    },
+    "display": {
+      "font": "Space Grotesk",
+      "weights": [700],
+      "style": "Hero text — oversized, compressed tracking, all-caps",
+      "google_fonts": true
+    }
+  },
+  "hero_type": "Split-screen kinetic reveal — left side: massive typographic statement animating letter-by-letter with staggered velocity. Right side: product silhouette emerging from pure black with a controlled light sweep. The brushstroke C logo pulses once as a signature stamp.",
+  "signature_moment": {
+    "type": "Custom — Product Arena Carousel",
+    "description": "A pinned scroll section where three brand zones (Nike, Puma, Adidas) exist as floating product stages in a dark void. As the user scrubs through the scroll, products rotate on invisible pedestals with dramatic rim lighting. Each brand zone has its own micro-atmosphere — subtle particle texture unique to each brand's identity. The transition between brands is a hard-cut blackout flash, like a camera strobe.",
+    "technical_approach": "GSAP ScrollTrigger pin (2.5vh duration). Three product card stages positioned absolutely. Scroll-scrub controls horizontal translate between stages + opacity crossfade. Each stage has CSS radial-gradient rim lighting. Brand transition uses a 100ms white flash overlay (opacity 0→1→0). No WebGL — pure CSS + GSAP for performance.",
+    "gsap_primitives": ["ScrollTrigger.create", "gsap.timeline", "pin: true", "scrub: 1", "gsap.fromTo opacity", "gsap.to x translateX"]
+  },
+  "scroll_journey": [
+    {
+      "section": 1,
+      "name": "HERO",
+      "vh": 1.5,
+      "animation": "Full-screen split reveal. Left: 'NO DOUBTS / NO LIMITS' text scales from 200% to 100% with letter-stagger. Right: hero product fades up from pure black. CJ-Sports logo brushstroke draws on with SVG path animation. Background: subtle carbon-fiber texture overlay.",
+      "character": "explosive → controlled",
+      "stops_scroll": false
+    },
+    {
+      "section": 2,
+      "name": "BRAND MANIFESTO",
+      "vh": 1,
+      "animation": "Single provocative statement fades in word-by-word on scroll. White text on void black. Each word lands with slight overshoot easing.",
+      "character": "confident + precise",
+      "stops_scroll": false
+    },
+    {
+      "section": 3,
+      "name": "PRODUCT ARENA — SIGNATURE MOMENT",
+      "vh": 2.5,
+      "animation": "Pinned scroll. Three brand product stages. Scroll-scrub horizontal carousel with strobe transitions. Dramatic rim-lit product presentations.",
+      "character": "theatrical + immersive",
+      "stops_scroll": true
+    },
+    {
+      "section": 4,
+      "name": "FEATURED DROPS",
+      "vh": 2,
+      "animation": "Product cards enter in a staggered grid. Each card has a perspective tilt on hover (3D transform). Cards alternate entrance direction — left/right/center. Hover reveals quick-add CTA.",
+      "character": "rhythmic + tactile",
+      "stops_scroll": false
+    },
+    {
+      "section": 5,
+      "name": "BRAND UNIVERSE",
+      "vh": 1.5,
+      "animation": "Three horizontal brand strips (Nike/Puma/Adidas) expand on scroll from thin lines to full-width panels. Each reveals brand-specific imagery and tagline.",
+      "character": "expanding + powerful",
+      "stops_scroll": false
+    },
+    {
+      "section": 6,
+      "name": "THE EDGE — WHY CJ-SPORTS",
+      "vh": 1,
+      "animation": "Numbered value propositions animate in sequence with a left-border accent line drawing down. Counters animate up (brands, products, customers).",
+      "character": "sharp + data-driven",
+      "stops_scroll": false
+    },
+    {
+      "section": 7,
+      "name": "EDITORIAL / LOOKBOOK",
+      "vh": 1.5,
+      "animation": "Full-bleed lifestyle imagery with parallax. Text overlays with mix-blend-mode difference for contrast. Scroll-speed offset between image and text layers.",
+      "character": "cinematic + atmospheric",
+      "stops_scroll": false
+    },
+    {
+      "section": 8,
+      "name": "CONTACT / NEWSLETTER",
+      "vh": 0.5,
+      "animation": "Clean fade-in. Email input with animated underline. Social links with stagger entrance.",
+      "character": "minimal + direct",
+      "stops_scroll": false
+    }
+  ],
+  "easing_system": {
+    "enter": "power3.out",
+    "exit": "power2.in",
+    "smooth": "power3.inOut",
+    "sharp": "expo.out",
+    "slow": "power1.inOut",
+    "explosive": "back.out(1.4)",
+    "snap": "elastic.out(1, 0.5)"
+  },
+  "custom_cursor": {
+    "default": "6px solid white dot",
+    "hover_link": "32px ring expansion with blur",
+    "hover_product": "Ring expands + 'SHOP' label appears",
+    "hover_brand": "Ring fills with brand-tinted glow"
+  },
+  "predicted_scores": {
+    "design": 7.8,
+    "design_rationale": "Monochrome-extreme palette with surgical white accents. Carbon-fiber texture language. No stock patterns — every surface engineered. Comparable to ON Energy (7.0) but pushed further with product-stage theatrics.",
+    "usability": 7.2,
+    "usability_rationale": "No WebGL blocking content. Clear nav hierarchy. Product-focused UX. Mobile-first responsive. Sub-3s LCP via next/image + static generation.",
+    "creativity": 7.6,
+    "creativity_rationale": "Product Arena strobe-transition carousel is a signature moment the jury hasn't seen in e-commerce. Brand-zone atmospheric differentiation. The carbon-fiber chassis concept drives every decision coherently.",
+    "content": 7.3,
+    "content_rationale": "Brand manifesto copy, trust signals (3 premium brands), editorial lookbook section. Stronger with real product photography.",
+    "overall": 7.48,
+    "target": "SOTM — no criterion below 7.0, Creativity at 7.6 is the spike"
+  }
+}
